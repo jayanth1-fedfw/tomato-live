@@ -1,4 +1,5 @@
 {
+  "regions": ["sin1"],
   "functions": { "app/main.py": { "maxDuration": 60 } },
   "crons": [{ "path": "/api/internal/tick", "schedule": "0 0 * * *" }]
 }
